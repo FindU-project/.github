@@ -55,10 +55,10 @@ flowchart LR
 ```
 
 ### AI 매칭 점수 구성 요약
-
-- **임베딩 모델:** `Bingsu/clip-vit-base-patch32-ko` (512차원, 이미지·텍스트 분리 임베딩)
-- **가중치:** Image-to-Image `50%` · Text-to-Image `20%` · Category `15%` · Location `10%` · Time `5%` (결측 항목 가중치 재분배)
-- **추천 기준:** 이미지 비교 가능 후보 임계값 `0.84` / Text-to-Image 전용 후보 `0.73` / 최대 `5`개 추천 *(세부 실험 결과 및 로직은 `FindU-AI` 레포 참고)*
+- **임베딩 모델**: `clip-ko-b32-findu-v2` (Bingsu 한국어 CLIP B/32를 파인튜닝, 512차원, 이미지/텍스트 분리 임베딩)
+  - 경찰청 데이터 기준 글→사진 검색 정확도(Top 5) 57% → 81%
+- **가중치**: Image-to-Image 50% · Text-to-Image 20% · Category 15% · Location 10% · Time 5% (결측 항목 가중치 재분배)
+- **추천 기준**: 이미지 비교 가능 후보 임계값 0.80 / Text-to-Image 전용 후보 0.70 / 최대 5개 추천 (세부 실험 결과 및 로직은 FindU-AI 레포 참고)
 
 ---
 
