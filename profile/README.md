@@ -78,7 +78,7 @@ flowchart LR
 
 | 파트 | 담당자 | 주요 담당 업무 |
 | --- | --- | --- |
-| **PM / Design** | [@dgh0811] dgh0811@gmail.com | 서비스 기획, Figma 와이어프레임·Hi-Fi UI 및 디자인 시스템 구축 |
+| **PM / Design** | SH | 서비스 기획, Figma 와이어프레임·Hi-Fi UI 및 디자인 시스템 구축 |
 | **Frontend** | [@woohyun0901](https://github.com/woohyun0901) | 전체 화면 구현, 백엔드 API 연동, 예외 화면 처리, Vercel 배포 |
 | **Backend** | [@seopx2](https://github.com/seopx2) | DB 설계, REST API·보안 구현, 비동기 AI 파이프라인·양방향 매칭, Docker/Render 배포 |
 | **AI 1 (Embedding)** | [@YunjiOh0529](https://github.com/YunjiOh0529) | 한국어 CLIP 임베딩 모델 구축, `/ai/embed` API 및 모델 파인튜닝 |
